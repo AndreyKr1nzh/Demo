@@ -1,0 +1,80 @@
+/* Контейнер страницы */
+.cart-container {
+  margin-top: 40px;
+  margin-bottom: 80px;
+}
+
+/* Карточка одного товара в корзине */
+.cart-item {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #f0f0f0;
+}
+
+.cart-item h5 {
+  margin: 0 0 5px 0;
+  color: var(--brand-brown);
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.cart-item-price {
+  color: #888;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* Поле ввода количества */
+.quantity-input {
+  width: 70px !important;
+  text-align: center;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+.quantity-input:focus {
+  border-color: var(--brand-green);
+  box-shadow: 0 0 0 0.2rem rgba(0, 160, 0, 0.1);
+}
+
+/* Панель оформления заказа */
+.checkout-panel {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid var(--brand-green);
+  position: sticky;
+  top: 100px; /* Чтобы панель "прилипала" при скролле */
+}
+
+.checkout-panel h4 {
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+  font-size: 1.2rem;
+}
+
+.total-price {
+  color: var(--brand-green);
+  font-weight: 800;
+  font-size: 1.5rem;
+}
+
+/* Стили для формы внутри панели */
+.checkout-panel .form-control {
+  padding: 10px 15px;
+  border-radius: 8px;
+  border: 1px solid #dee2e6;
+}
+
+.checkout-panel .form-control:focus {
+  border-color: var(--brand-green);
+  box-shadow: 0 0 0 0.2rem rgba(0, 160, 0, 0.15);
+}
